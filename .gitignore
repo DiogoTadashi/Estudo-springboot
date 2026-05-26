@@ -22,3 +22,44 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# IntelliJ IDEA
+.idea/
+*.iml
+/out/
+
+# Maven
+/target/
+
+# Gradle
+/build/
+/.gradle/
+/classes/
+
+# Arquivos de ambiente (segurança)
+.env
+.env.*
+
+# Logs
+*.log
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos de backup
+*.swp
+*.bak
+*.tmp
+
+#Docker
+docker-compose.yml
+docker-compose.override.yml
+
+*.pid
+
+#Testes
+/.testcontainers/
+
+#Outras IDEs
+.vscode/ (se alguém abrir no VS Code).
